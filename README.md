@@ -201,6 +201,15 @@ Configura los siguientes secretos en tu repositorio:
 
 ---
 
+## Desarrollo con Docker
+
+```bash
+cp .env.example .env   # define GOOGLE_SERVICE_ACCOUNT_JSON
+docker compose run --rm app
+```
+
+Envía los sitemaps de `config/sitemaps.json` y termina. Requiere el JSON de la cuenta de servicio de Google en `GOOGLE_SERVICE_ACCOUNT_JSON`.
+
 ## Contribución
 
 Las contribuciones son bienvenidas. Para cambios grandes, por favor abre un issue primero para discutir lo que te gustaría cambiar.
